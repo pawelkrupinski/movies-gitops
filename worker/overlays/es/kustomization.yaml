@@ -28,4 +28,4 @@ patches:
 # policy, so holding the fleet's scan rolls Spain alone. Ordinarily both policies name the same tag.
 images:
   - name: registry.kinowo.net/movies-worker
-    newTag: main-20261226181349-a24c6c3 # {"$imagepolicy": "flux-system:movies-worker-canary:tag"}
+    newTag: main-20261226194419-08444dd # {"$imagepolicy": "flux-system:movies-worker-canary:tag"}
